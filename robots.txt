@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jinricp365.github.io/jinricpnet-xyz-guide/sitemap.xml
